@@ -146,8 +146,8 @@
     .settingsrow:last-child{border:0}
     .settingsrow:first-child{padding-top:0}
     /* header only on Home */
-    body:not([data-page="dashboard"]) .top{display:none}
-    body:not([data-page="dashboard"]) .pagehead{margin-top:8px}
+    body:not([data-view="dashboard"]) .top{display:none}
+    body:not([data-view="dashboard"]) .pagehead{margin-top:8px}
     /* motion */
     .page.active .card,.page.active .pagehead,.page.active .welcome,.top{animation:rise .55s cubic-bezier(.2,.75,.25,1) both;animation-delay:calc(var(--i,0) * 55ms)}
     @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
@@ -217,7 +217,7 @@
     }
   </style>
 </head>
-<body data-page="dashboard">
+<body data-view="dashboard">
 <div class="toast" id="toast">Saved</div>
 <div class="app">
   <header class="top"><div class="brand"><div class="logo">M</div><div><h1 id="greeting">Hi, Tosin</h1><small id="headerDate"></small></div></div><div class="topright"><button class="avatar" id="settingsBtn" data-page="settings" title="Settings &amp; backup" aria-label="Settings and backup" ><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button></div></header>
@@ -278,7 +278,7 @@
  const defaultRoadmap=[{stage:'Days 1–30 · Build your foundation',items:['Choose two primary services','Define packages, deliverables and boundaries','Organize your best work into a portfolio']},{stage:'Days 31–60 · Acquire clients',items:['Identify 20 potential clients','Send targeted pitches and follow-ups','Publish a project breakdown']},{stage:'Days 61–90 · Build recurring income',items:['Secure an additional paying client','Deliver excellent work and ask for a testimonial','Explore a recurring monthly arrangement']}];
  const defaults={target:2500,checkins:{},income:[],habits:['One focused build session','One income-generating action','Learn or practise a skill','Take time away from screens'],habitLog:{},roadmap:defaultRoadmap.map(g=>({...g,items:g.items.map(t=>({text:t,done:false}))})),reviews:{}};
  let data=load(); function load(){try{return {...structuredClone(defaults),...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch(e){return structuredClone(defaults)}} function save(){localStorage.setItem(KEY,JSON.stringify(data));render();} function toast(msg='Saved'){const t=$('#toast');t.textContent=msg;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),1600)}
- function go(page){document.body.dataset.page=page;$$('.page').forEach(p=>p.classList.toggle('active',p.id==='page-'+page));$$('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===page));$('#settingsBtn').classList.toggle('active',page==='settings');window.scrollTo(0,0);animateIn();if(page==='checkin')loadCheckin();}
+ function go(page){document.body.dataset.view=page;$$('.page').forEach(p=>p.classList.toggle('active',p.id==='page-'+page));$$('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===page));$('#settingsBtn').classList.toggle('active',page==='settings');window.scrollTo(0,0);animateIn();if(page==='checkin')loadCheckin();}
  $$('[data-page]').forEach(b=>b.addEventListener('click',()=>go(b.dataset.page))); $$('[data-go]').forEach(b=>b.addEventListener('click',()=>go(b.dataset.go)));
  function monthIncome(m=month()){return data.income.filter(x=>x.date?.slice(0,7)===m).reduce((a,x)=>a+Number(x.amount),0)} function outsideIncome(m=month()){return data.income.filter(x=>x.date?.slice(0,7)===m&&x.source!=='Lens to Court').reduce((a,x)=>a+Number(x.amount),0)}
  function completedRoadmap(){return data.roadmap.reduce((a,g)=>a+g.items.filter(i=>i.done).length,0)} function totalRoadmap(){return data.roadmap.reduce((a,g)=>a+g.items.length,0)}
