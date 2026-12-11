@@ -2,28 +2,179 @@
 <html lang="en">
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#0b0d12"><meta name="description" content="Momentum — your personal operating system for growth, income and consistency.">
+  <meta name="theme-color" content="#000000"><meta name="description" content="Momentum — your personal operating system for growth, income and consistency.">
   <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="apple-touch-icon.png">
   <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Momentum">
   <title>Momentum — Personal Growth OS</title>
   <style>
-    :root{color-scheme:dark;--bg:#0b0d12;--panel:#121620;--panel2:#171d29;--line:#252d3b;--text:#eef2f8;--muted:#8994a7;--accent:#a3e635;--accent2:#c5f477;--red:#fb7185;--blue:#7dd3fc;--radius:18px;--shadow:0 16px 40px #0005}
-    *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#1e2a1d 0,transparent 35%),var(--bg);color:var(--text);font:15px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}button,input,textarea,select{font:inherit}button{cursor:pointer}.app{max-width:1180px;margin:auto;padding:24px 22px 110px}.top{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:26px}.brand{display:flex;align-items:center;gap:12px}.logo{width:42px;height:42px;border-radius:14px;background:var(--accent);color:#15200a;display:grid;place-items:center;font-weight:900;font-size:22px}.brand h1{font-size:19px;margin:0;letter-spacing:-.5px}.brand small{color:var(--muted)}.topright{display:flex;align-items:center;gap:10px}.date{color:var(--muted);font-size:13px}.avatar{width:36px;height:36px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;color:var(--accent);font-weight:700}.divider{height:1px;background:var(--line)}.avatar.active{border-color:var(--accent);background:#202a18!important}.welcome{margin:18px 0 22px}.eyebrow{color:var(--accent);font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:1.4px}.welcome h2{font-size:clamp(25px,4vw,36px);letter-spacing:-1.2px;margin:5px 0}.welcome p{margin:0;color:var(--muted)}.grid{display:grid;gap:15px}.stats{grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:16px}.card{background:linear-gradient(145deg,#151b26,#11151e);border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow);min-width:0}.statlabel{font-size:12px;color:var(--muted);display:flex;justify-content:space-between;gap:8px}.statvalue{font-size:27px;font-weight:750;letter-spacing:-1px;margin:7px 0 2px}.statnote{font-size:11px;color:var(--muted)}.accent{color:var(--accent)}.layout{grid-template-columns:1.25fr .75fr;align-items:start}.sectionhead{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:13px}.sectionhead h3{margin:0;font-size:16px}.sectionhead span{font-size:12px;color:var(--muted)}.tasklist{display:grid;gap:9px}.task{display:flex;align-items:flex-start;gap:11px;padding:12px;border-radius:13px;background:#0e131c;border:1px solid #202938}.task input{accent-color:var(--accent);width:17px;height:17px;margin-top:3px}.task label{flex:1;cursor:pointer}.task.done label{text-decoration:line-through;color:var(--muted)}.task small{display:block;color:var(--muted);font-size:11px}.progress{height:7px;background:#252d3b;border-radius:20px;overflow:hidden}.progress>i{display:block;height:100%;background:var(--accent);border-radius:20px;transition:width .2s}.progressrow{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin:10px 0 7px}.btn{border:1px solid var(--line);background:var(--panel2);color:var(--text);padding:10px 13px;border-radius:11px;font-weight:650;font-size:13px}.btn:hover{border-color:#63734d}.btn.primary{background:var(--accent);color:#18210d;border-color:var(--accent)}.btn.ghost{background:transparent}.btn.danger{color:var(--red)}.btn.small{padding:7px 10px;font-size:12px}.actions{display:flex;gap:8px;flex-wrap:wrap}.muted{color:var(--muted)}.subgrid{grid-template-columns:1fr 1fr;margin-top:15px}.goalrow{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:11px 0;border-bottom:1px solid var(--line)}.goalrow:last-child{border:0}.goalrow strong{font-size:13px}.goalrow small{display:block;color:var(--muted);font-size:11px}.pill{font-size:10px;padding:4px 8px;border-radius:30px;background:#26321a;color:var(--accent);white-space:nowrap}.pill.blue{background:#172b37;color:var(--blue)}.nav{position:fixed;z-index:20;bottom:0;left:0;right:0;background:#0b0d12ed;backdrop-filter:blur(18px);border-top:1px solid var(--line);padding:9px max(12px,env(safe-area-inset-right)) calc(9px + env(safe-area-inset-bottom));display:flex;justify-content:center;gap:4px}.nav button{background:none;border:0;color:var(--muted);padding:7px 13px;border-radius:12px;display:flex;align-items:center;gap:7px;font-size:12px}.nav button.active{background:#202a18;color:var(--accent)}.nav svg{width:17px;height:17px}.page{display:none}.page.active{display:block}.pagehead{margin:12px 0 20px}.pagehead h2{font-size:27px;margin:0 0 4px;letter-spacing:-.7px}.pagehead p{margin:0;color:var(--muted)}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.field{display:grid;gap:6px}.field.full{grid-column:1/-1}.field label{font-size:12px;color:#b8c1d0;font-weight:650}.field input,.field textarea,.field select{width:100%;background:#0b1018;border:1px solid var(--line);color:var(--text);border-radius:11px;padding:11px 12px;outline:none}.field input:focus,.field textarea:focus,.field select:focus{border-color:#789b43}.field textarea{min-height:80px;resize:vertical}.formactions{display:flex;gap:9px;margin-top:15px}.checkinlayout{grid-template-columns:1fr .8fr;align-items:start}.question{padding:15px 0;border-bottom:1px solid var(--line)}.question:last-child{border:0}.question label{display:block;font-weight:650;margin-bottom:8px}.question textarea{width:100%;min-height:68px;background:#0b1018;border:1px solid var(--line);border-radius:11px;color:var(--text);padding:10px;resize:vertical}.monthbar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:15px}.bigmoney{font-size:34px;font-weight:800;letter-spacing:-1.5px}.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;font-size:13px}th,td{text-align:left;padding:11px 9px;border-bottom:1px solid var(--line);white-space:nowrap}th{color:var(--muted);font-size:11px;font-weight:650}td:last-child,th:last-child{text-align:right}.empty{padding:25px;text-align:center;color:var(--muted);font-size:13px}.habit{display:flex;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid var(--line)}.habit input{accent-color:var(--accent);width:18px;height:18px}.habit span{flex:1}.habit small{color:var(--muted)}.weekdays{display:grid;grid-template-columns:repeat(7,1fr);gap:7px}.daybox{background:#0d131c;border:1px solid var(--line);border-radius:11px;padding:10px 4px;text-align:center}.daybox strong{display:block;font-size:12px}.daybox span{font-size:10px;color:var(--muted)}.daybox.good{border-color:#607e35;background:#1b2815}.toast{position:fixed;top:18px;left:50%;transform:translateX(-50%);z-index:50;background:#d9f99d;color:#17210b;padding:10px 16px;border-radius:30px;font-size:13px;font-weight:700;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .2s}.toast.show{opacity:1}.modalback{position:fixed;inset:0;background:#0009;z-index:40;display:none;align-items:center;justify-content:center;padding:18px}.modalback.show{display:flex}.modal{width:min(520px,100%);background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:20px;max-height:90vh;overflow:auto}.modal h3{margin:0 0 15px}.footnote{font-size:11px;color:var(--muted);margin-top:14px;line-height:1.6}.hidden{display:none!important}.barchart{height:145px;display:flex;align-items:end;gap:8px;padding-top:15px}.barcol{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;min-width:0}.bar{width:100%;max-width:35px;border-radius:7px 7px 2px 2px;background:linear-gradient(180deg,#c5f477,#668c31);min-height:3px}.barcol small{font-size:10px;color:var(--muted)}.barcol em{font-style:normal;font-size:9px;color:var(--muted)}.settingsrow{display:flex;justify-content:space-between;align-items:center;padding:14px 0;border-bottom:1px solid var(--line);gap:15px}.settingsrow:last-child{border:0}
-    @media(max-width:760px){.app{padding:17px 14px 105px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.layout,.checkinlayout{grid-template-columns:1fr}.subgrid{grid-template-columns:1fr}.date{display:none}.nav{justify-content:space-around}.nav button{flex-direction:column;gap:3px;padding:7px 8px;font-size:10px;flex:1}.nav svg{width:19px;height:19px}.formgrid{grid-template-columns:1fr}.field.full{grid-column:auto}.card{padding:15px}.welcome{margin-top:12px}}
+    :root{color-scheme:dark;--bg:#000;--panel:#0e0e0e;--panel2:#161616;--line:#222;--line2:#2e2e2e;--text:#f4f4f4;--muted:#8c8c8c;--soft:#bdbdbd;--green:#4ade80;--green-dim:#123a22;--red:#f87171;--radius:16px}
+    *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+    body{margin:0;background:var(--bg);color:var(--text);font:15px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+    button,input,textarea,select{font:inherit}button{cursor:pointer}
+    .app{max-width:960px;margin:auto;padding:28px 24px 120px}
+    /* header */
+    .top{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:8px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:38px;height:38px;border-radius:11px;background:#fff;color:#000;display:grid;place-items:center;font-weight:900;font-size:19px}
+    .brand h1{font-size:18px;margin:0;letter-spacing:-.3px;font-weight:700}
+    .brand small{color:var(--muted);font-size:12px}
+    .topright{display:flex;align-items:center;gap:12px}
+    .date{color:var(--muted);font-size:13px}
+    .avatar{width:40px;height:40px;border:1px solid var(--line2);border-radius:50%;display:grid;place-items:center;color:var(--soft);padding:0;background:transparent}
+    .avatar:hover{color:#fff;border-color:#555}
+    .avatar.active{color:#fff;border-color:#fff}
+    /* headings */
+    .welcome{margin:28px 0 26px}
+    .eyebrow{color:var(--muted);font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:1.6px}
+    .welcome h2{font-size:clamp(28px,5vw,38px);letter-spacing:-1px;margin:6px 0 4px;font-weight:700}
+    .welcome p{margin:0;color:var(--muted)}
+    .accent{color:var(--muted)}
+    .pagehead{margin:28px 0 24px}
+    .pagehead h2{font-size:28px;margin:6px 0 4px;letter-spacing:-.6px;font-weight:700}
+    .pagehead p{margin:0;color:var(--muted)}
+    /* layout */
+    .grid{display:grid;gap:16px}
+    .stats{grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:16px}
+    .layout{grid-template-columns:1.2fr .8fr;align-items:start}
+    .subgrid{grid-template-columns:1fr 1fr;margin-top:16px}
+    .checkinlayout{grid-template-columns:1fr 1fr;align-items:start}
+    .card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:22px;min-width:0}
+    /* stats */
+    .statlabel{font-size:12px;color:var(--muted);display:flex;justify-content:space-between;gap:8px}
+    .statvalue{font-size:28px;font-weight:700;letter-spacing:-.8px;margin:6px 0 0;color:#fff}
+    .statnote{font-size:12px;color:var(--muted)}
+    /* sections */
+    .sectionhead{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:16px}
+    .sectionhead h3{margin:0;font-size:16px;font-weight:650}
+    .sectionhead span{font-size:12px;color:var(--muted)}
+    .muted{color:var(--muted)}
+    .footnote{font-size:12px;color:var(--muted);margin-top:16px;line-height:1.6}
+    .divider{height:1px;background:var(--line)}
+    .empty{padding:28px 12px;text-align:center;color:var(--muted);font-size:13px}
+    .hidden{display:none!important}
+    /* tasks & checkboxes (green) */
+    .tasklist{display:grid;gap:10px}
+    .task{display:flex;align-items:flex-start;gap:12px;padding:14px;border-radius:12px;background:var(--panel2);border:1px solid var(--line)}
+    .task input,.habit input{accent-color:var(--green);width:20px;height:20px;margin-top:2px;flex:none}
+    .task label{flex:1;cursor:pointer}
+    .task.done{border-color:var(--green-dim)}
+    .task.done label{text-decoration:line-through;color:var(--muted)}
+    .task small{display:block;color:var(--muted);font-size:12px;margin-top:2px}
+    /* progress (green) */
+    .progress{height:6px;background:#1f1f1f;border-radius:20px;overflow:hidden}
+    .progress>i{display:block;height:100%;background:var(--green);border-radius:20px;transition:width .3s}
+    .progressrow{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin:14px 0 8px}
+    .progressrow strong{color:#fff}
+    /* buttons */
+    .btn{border:1px solid var(--line2);background:transparent;color:var(--text);padding:12px 16px;border-radius:12px;font-weight:600;font-size:14px;min-height:44px}
+    .btn:hover{border-color:#555}
+    .btn.primary{background:#fff;color:#000;border-color:#fff}
+    .btn.primary:hover{background:#e6e6e6}
+    .btn.ghost{border-color:transparent;color:var(--muted)}
+    .btn.danger{color:var(--red)}
+    .btn.small{padding:6px 10px;font-size:12px;min-height:32px}
+    .actions{display:flex;gap:10px;flex-wrap:wrap}
+    /* rows & pills */
+    .goalrow{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:13px 0;border-bottom:1px solid var(--line)}
+    .goalrow:last-child{border:0}
+    .goalrow strong{font-size:14px;font-weight:600}
+    .goalrow small{display:block;color:var(--muted);font-size:12px}
+    .pill{font-size:11px;padding:3px 9px;border-radius:30px;border:1px solid var(--line2);color:var(--soft);white-space:nowrap}
+    .pill.blue{color:var(--muted)}
+    /* bottom nav */
+    .nav{position:fixed;z-index:20;bottom:0;left:0;right:0;background:rgba(0,0,0,.88);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-top:1px solid var(--line);padding:8px max(10px,env(safe-area-inset-right)) calc(8px + env(safe-area-inset-bottom));display:flex;justify-content:center;gap:4px}
+    .nav button{background:none;border:0;color:#6f6f6f;padding:8px 14px;border-radius:12px;display:flex;align-items:center;gap:8px;font-size:12px;font-weight:500}
+    .nav button.active{color:#fff;background:#1a1a1a}
+    .nav svg{width:18px;height:18px}
+    .page{display:none}.page.active{display:block;animation:fade .2s ease}
+    @keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+    /* forms */
+    .formgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    .field{display:grid;gap:7px}
+    .field.full{grid-column:1/-1}
+    .field label,.question label{font-size:13px;color:var(--soft);font-weight:600}
+    .field input,.field textarea,.field select,.question textarea{width:100%;background:#080808;border:1px solid var(--line2);color:var(--text);border-radius:12px;padding:12px 14px;outline:none;font-size:15px}
+    .field input:focus,.field textarea:focus,.field select:focus,.question textarea:focus{border-color:#8a8a8a}
+    .field textarea{min-height:76px;resize:vertical}
+    .formactions{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+    .question{padding:16px 0;border-bottom:1px solid var(--line)}
+    .question:first-child{padding-top:0}
+    .question:last-of-type{border:0}
+    .question label{display:block;margin-bottom:8px}
+    .question textarea{min-height:68px;resize:vertical}
+    .monthbar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:16px}
+    /* collapsible */
+    details.more{margin-top:22px;border:1px solid var(--line);border-radius:12px;background:var(--panel2)}
+    details.more>summary{list-style:none;cursor:pointer;padding:14px 16px;display:flex;justify-content:space-between;align-items:center;gap:10px;font-weight:600;font-size:14px}
+    details.more>summary::-webkit-details-marker{display:none}
+    details.more>summary::after{content:"+";color:var(--muted);font-size:20px;line-height:1}
+    details.more[open]>summary::after{content:"–"}
+    details.more>summary small{display:block;color:var(--muted);font-weight:400;font-size:12px}
+    details.more .inner{padding:0 16px 16px}
+    /* income */
+    .bigmoney{font-size:34px;font-weight:800;letter-spacing:-1.5px}
+    .tablewrap{overflow:auto}
+    table{width:100%;border-collapse:collapse;font-size:13px}
+    th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+    th{color:var(--muted);font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.6px}
+    td:last-child,th:last-child{text-align:right}
+    .incrow{display:flex;align-items:center;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}.incrow:last-child{border:0}.incmain{flex:1;min-width:0}.incmain strong{display:block;font-size:14px;font-weight:600}.incmain small{color:var(--muted);font-size:12px}.incamt{font-weight:700;font-size:15px}
+    .barchart{height:150px;display:flex;align-items:end;gap:10px;padding-top:15px}
+    .barcol{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;min-width:0}
+    .bar{width:100%;max-width:34px;border-radius:6px 6px 2px 2px;background:#d4d4d4;min-height:3px}
+    .barcol:last-child .bar{background:#fff}
+    .barcol small{font-size:11px;color:var(--muted)}
+    .barcol em{font-style:normal;font-size:10px;color:var(--muted)}
+    /* habits */
+    .habit{display:flex;align-items:center;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+    .habit span{flex:1}
+    .habit small{color:var(--muted)}
+    .weekdays{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+    .daybox{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:10px 2px;text-align:center}
+    .daybox strong{display:block;font-size:11px;font-weight:600;color:var(--soft)}
+    .daybox span{font-size:11px;color:var(--muted)}
+    .daybox.good{border-color:var(--green-dim);background:#0b1a10}
+    .daybox.good span{color:var(--green)}
+    /* overlays */
+    .toast{position:fixed;top:18px;left:50%;transform:translateX(-50%);z-index:50;background:#fff;color:#000;padding:10px 18px;border-radius:30px;font-size:13px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .2s}
+    .toast.show{opacity:1}
+    .modalback{position:fixed;inset:0;background:rgba(0,0,0,.75);z-index:40;display:none;align-items:center;justify-content:center;padding:18px}
+    .modalback.show{display:flex}
+    .modal{width:min(480px,100%);background:var(--panel);border:1px solid var(--line2);border-radius:18px;padding:22px;max-height:90vh;overflow:auto}
+    .modal h3{margin:0 0 16px}
+    .settingsrow{display:flex;justify-content:space-between;align-items:center;padding:16px 0;border-bottom:1px solid var(--line);gap:16px}
+    .settingsrow:last-child{border:0}
+    .settingsrow:first-child{padding-top:0}
+    @media(max-width:760px){
+      .app{padding:20px 16px 110px}
+      .stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+      .stats .card{padding:16px}
+      .layout,.checkinlayout,.subgrid,.formgrid{grid-template-columns:1fr}
+      .field.full{grid-column:auto}
+      .date{display:none}
+      .card{padding:18px}
+      .nav{justify-content:space-around}
+      .nav button{flex-direction:column;gap:3px;padding:6px 4px;font-size:10px;flex:1}
+      .nav svg{width:20px;height:20px}
+      .welcome{margin:22px 0 22px}
+      .pagehead{margin:22px 0 20px}
+      .statvalue{font-size:24px}
+      .settingsrow{flex-wrap:wrap}
+    }
   </style>
 </head>
 <body>
 <div class="toast" id="toast">Saved</div>
 <div class="app">
-  <header class="top"><div class="brand"><div class="logo">M</div><div><h1>Momentum</h1><small>Your personal growth OS</small></div></div><div class="topright"><span class="date" id="todayLabel"></span><button class="avatar" id="settingsBtn" data-page="settings" title="Settings &amp; backup" aria-label="Settings and backup" style="background:none;cursor:pointer"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button></div></header>
+  <header class="top"><div class="brand"><div class="logo">M</div><div><h1>Momentum</h1><small>Your personal growth OS</small></div></div><div class="topright"><span class="date" id="todayLabel"></span><button class="avatar" id="settingsBtn" data-page="settings" title="Settings &amp; backup" aria-label="Settings and backup" ><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button></div></header>
   <main>
     <section class="page active" id="page-dashboard">
       <div class="welcome"><div class="eyebrow">Your next chapter starts here</div><h2>Make today count<span class="accent">.</span></h2><p id="dashboardDate">A little progress, consistently.</p></div>
       <div class="grid stats">
-        <div class="card"><div class="statlabel">Monthly income <span>↗</span></div><div class="statvalue" id="statIncome">$0</div><div class="statnote" id="statIncomeNote">of $2,500 goal</div></div>
-        <div class="card"><div class="statlabel">Goal progress <span>◎</span></div><div class="statvalue" id="statGoal">0%</div><div class="statnote">Monthly income target</div></div>
-        <div class="card"><div class="statlabel">Check-ins <span>✎</span></div><div class="statvalue" id="statCheckins">0</div><div class="statnote">Days reflected this month</div></div>
-        <div class="card"><div class="statlabel">Habits today <span>✓</span></div><div class="statvalue" id="statHabits">0/4</div><div class="statnote">Small actions add up</div></div>
+        <div class="card"><div class="statlabel">Monthly income</div><div class="statvalue" id="statIncome">$0</div><div class="statnote" id="statIncomeNote">of $2,500 goal</div></div>
+        <div class="card"><div class="statlabel">Goal progress</div><div class="statvalue" id="statGoal">0%</div><div class="statnote">Monthly income target</div></div>
+        <div class="card"><div class="statlabel">Check-ins</div><div class="statvalue" id="statCheckins">0</div><div class="statnote">Days reflected this month</div></div>
+        <div class="card"><div class="statlabel">Habits today</div><div class="statvalue" id="statHabits">0/4</div><div class="statnote">Small actions add up</div></div>
       </div>
       <div class="grid layout">
         <div class="card"><div class="sectionhead"><h3>Today's priorities</h3><span id="taskProgressText">0 of 4 done</span></div><div class="progress"><i id="taskProgress" style="width:0%"></i></div><div class="tasklist" id="todayTasks" style="margin-top:14px"></div><div class="actions" style="margin-top:14px"><button class="btn primary" data-go="checkin">Complete daily check-in</button><button class="btn" data-go="goals">View roadmap</button></div></div>
@@ -36,14 +187,14 @@
 <div class="field"><label>What did I actually accomplish?</label><textarea name="accomplished" placeholder="List what got done..."></textarea></div>
 <div class="field" style="margin-top:12px"><label>What did I avoid or struggle with?</label><textarea name="avoided" placeholder="Be honest, not harsh..."></textarea></div>
 <div class="field" style="margin-top:12px"><label>What can I improve tomorrow?</label><textarea name="improve" placeholder="One adjustment for tomorrow..."></textarea></div>
-<div class="divider" style="margin:18px 0"></div>
-<div class="sectionhead"><h3>Daily pattern tracker</h3><span>Understand, don't judge</span></div>
-<p class="muted" style="font-size:12px;margin:0 0 12px">Use these questions when your day didn't go as planned. The goal is to notice what happened and understand the pattern, not to beat yourself up.</p>
+<details class="more" id="patternTracker"><summary><span>Daily pattern tracker<small>Day didn't go to plan? Tap to open</small></span></summary><div class="inner">
+<p class="muted" style="font-size:12px;margin:0 0 14px">Notice what happened and understand the pattern — not to beat yourself up.</p>
 <div class="field"><label>1. What was I supposed to be doing?</label><textarea name="intended" placeholder="The task or activity I planned to focus on..."></textarea></div>
 <div class="field" style="margin-top:12px"><label>2. What happened?</label><textarea name="situation" placeholder="Describe the situation honestly..."></textarea></div>
 <div class="field" style="margin-top:12px"><label>3. What did I do instead?</label><textarea name="instead" placeholder="What did I spend my time or attention on?"></textarea></div>
 <div class="field" style="margin-top:12px"><label>4. Why did I do that?</label><textarea name="reason" placeholder="Was I tired, distracted, overwhelmed, avoiding something, or something else?"></textarea></div>
 <div class="field" style="margin-top:12px"><label>5. What will I do differently next time?</label><textarea name="nextTime" placeholder="One realistic change or action..."></textarea></div>
+</div></details>
 <div class="formactions"><button class="btn primary" type="submit">Save reflection</button></div></form><p class="footnote">You don't need a perfect day. You need an honest review and a next step.</p></div></div><div class="card" style="margin-top:15px"><div class="sectionhead"><h3>Recent check-ins</h3><span>Saved on this device</span></div><div id="recentCheckins" class="empty">Your saved reflections will appear here.</div></div></section>
 
     <section class="page" id="page-goals"><div class="pagehead"><div class="eyebrow">Direction over distraction</div><h2>Goals & roadmap</h2><p>Keep the bigger picture visible and turn it into milestones.</p></div><div class="grid layout"><div class="card"><div class="sectionhead"><h3>12-month mission</h3><span class="pill">North star</span></div><h2 style="font-size:22px;margin:4px 0 8px">Build financial independence through creative skills.</h2><p class="muted" style="font-size:13px">Your current job is a foundation. Build additional income through design services, content repurposing and experiments in AI video and Claude-assisted tools.</p><div class="field" style="margin-top:15px"><label>12-month income target (USD)</label><input id="goalTargetInput" type="number" min="1" step="50" value="2500"></div><button class="btn primary" id="saveGoalTarget" style="margin-top:10px">Update income target</button></div><div class="card"><div class="sectionhead"><h3>Core priorities</h3></div><div class="goalrow"><div><strong>Increase monthly income</strong><small>Build a second reliable income stream</small></div><span class="pill">Priority 1</span></div><div class="goalrow"><div><strong>Improve consistency</strong><small>Finish what you start; track execution</small></div><span class="pill">Priority 2</span></div><div class="goalrow"><div><strong>Reduce income dependence</strong><small>Build clients and opportunities outside one employer</small></div><span class="pill">Priority 3</span></div></div></div><div class="card" style="margin-top:15px"><div class="sectionhead"><h3>90-day roadmap</h3><span id="roadmapCount">0/9 milestones</span></div><div id="roadmapList"></div><p class="footnote">Milestones are editable through your progress. Focus on one stage at a time; don't turn this into another source of pressure.</p></div></section>
@@ -82,14 +233,14 @@
  const tasks=[['Complete your daily check-in','Reflect and set an intention'],['Take one income-generating action','Pitch, follow up or improve an offer'],['Move one independent project forward','Build something tangible'],['Protect your focus','Notice and interrupt one unhelpful pattern']];let checked=data.habitLog[d+'-tasks']||[];$('#todayTasks').innerHTML=tasks.map((t,i)=>`<div class="task ${checked.includes(i)?'done':''}"><input type="checkbox" data-task="${i}" ${checked.includes(i)?'checked':''}><label>${t[0]}<small>${t[1]}</small></label></div>`).join('');$('#taskProgressText').textContent=checked.length+' of 4 done';$('#taskProgress').style.width=(checked.length/4*100)+'%';$$('[data-task]').forEach(el=>el.addEventListener('change',()=>{let a=data.habitLog[d+'-tasks']||[];data.habitLog[d+'-tasks']=el.checked?[...a,Number(el.dataset.task)]:a.filter(x=>x!==Number(el.dataset.task));save()}));
  let rp=totalRoadmap()?Math.round(completedRoadmap()/totalRoadmap()*100):0;$('#roadmapPct').textContent=rp+'%';$('#roadmapBar').style.width=rp+'%';$('#weekSnapshot').innerHTML=weekDays().map(x=>`<div class="daybox ${dayScore(x.date)>0?'good':''}"><strong>${x.name}</strong><span>${dayScore(x.date)>0?'✓':'—'}</span></div>`).join('');$('#reflectionPrompt').textContent=data.checkins[d]?.priority||'What is one thing you can do today to move closer to financial independence?';
  $('#goalTargetInput').value=data.target;$('#roadmapCount').textContent=completedRoadmap()+'/'+totalRoadmap()+' milestones';$('#roadmapList').innerHTML=data.roadmap.map((g,gi)=>`<div style="padding:12px 0;border-bottom:1px solid var(--line)"><strong style="font-size:13px">${g.stage}</strong>${g.items.map((it,ii)=>`<div class="task ${it.done?'done':''}" style="margin-top:8px"><input type="checkbox" data-road="${gi}:${ii}" ${it.done?'checked':''}><label>${it.text}</label></div>`).join('')}</div>`).join('');$$('[data-road]').forEach(el=>el.addEventListener('change',()=>{let [g,i]=el.dataset.road.split(':').map(Number);data.roadmap[g].items[i].done=el.checked;save()}));
- $('#incomeTotal').textContent=fmt(income);$('#incomeGoal').textContent=fmt(data.target);$('#incomeRemaining').textContent=fmt(Math.max(0,data.target-income));$('#outsideIncome').textContent=fmt(outsideIncome());$('#incomeEntriesCount').textContent=data.income.length+' entries';$('#incomeHistory').innerHTML=data.income.length?`<table><thead><tr><th>Date</th><th>Source</th><th>Note</th><th>Amount</th><th></th></tr></thead><tbody>${[...data.income].sort((a,b)=>b.date.localeCompare(a.date)).map(x=>`<tr><td>${dateLabel(x.date)}</td><td>${esc(x.source)}</td><td>${esc(x.note||'—')}</td><td>${fmt(x.amount)}</td><td><button class="btn small danger" data-del-income="${x.id}">Delete</button></td></tr>`).join('')}</tbody></table>`:'<div class="empty">No income entries yet. Add your first payment above.</div>';
+ $('#incomeTotal').textContent=fmt(income);$('#incomeGoal').textContent=fmt(data.target);$('#incomeRemaining').textContent=fmt(Math.max(0,data.target-income));$('#outsideIncome').textContent=fmt(outsideIncome());$('#incomeEntriesCount').textContent=data.income.length+' entries';$('#incomeHistory').innerHTML=data.income.length?[...data.income].sort((a,b)=>b.date.localeCompare(a.date)).map(x=>`<div class="incrow"><div class="incmain"><strong>${esc(x.source)}</strong><small>${dateLabel(x.date)}${x.note?' · '+esc(x.note):''}</small></div><div class="incamt">${fmt(x.amount)}</div><button class="btn small ghost" data-del-income="${x.id}" aria-label="Delete entry" title="Delete">×</button></div>`).join(''):'<div class="empty">No income entries yet. Add your first payment above.</div>';
  $$('[data-del-income]').forEach(b=>b.addEventListener('click',()=>{if(confirm('Delete this income entry?')){data.income=data.income.filter(x=>x.id!==b.dataset.delIncome);save()}}));renderChart();renderHabits();renderCheckins();renderReviews();$('#reviewWeekLabel').textContent='Week of '+dateLabel(weekDays()[0].date);}
  function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
  function weekDays(){let arr=[];let d=new Date();d.setHours(12,0,0,0);d.setDate(d.getDate()-6);for(let i=0;i<7;i++){let x=new Date(d);x.setDate(d.getDate()+i);arr.push({date:iso(x),name:x.toLocaleDateString('en-US',{weekday:'short'})})}return arr}
  function dayScore(d){return (data.habitLog[d]||[]).length+(data.checkins[d]?1:0)}
  function renderChart(){let months=[];let d=new Date();d.setDate(1);for(let i=5;i>=0;i--){let x=new Date(d.getFullYear(),d.getMonth()-i,1);months.push({key:iso(x).slice(0,7),label:x.toLocaleDateString('en-US',{month:'short'})})}let vals=months.map(x=>monthIncome(x.key)),max=Math.max(1,...vals);$('#incomeChart').innerHTML=months.map((x,i)=>`<div class="barcol"><em>${vals[i]?fmt(vals[i]):''}</em><div class="bar" style="height:${Math.max(3,vals[i]/max*95)}px"></div><small>${x.label}</small></div>`).join('')}
  function renderHabits(){let d=today(),done=data.habitLog[d]||[];$('#habitDate').textContent=dateLabel(d);$('#habitList').innerHTML=data.habits.map((h,i)=>`<div class="habit"><input type="checkbox" data-habit="${i}" ${done.includes(i)?'checked':''}><span>${esc(h)}</span><button class="btn small ghost" data-remove-habit="${i}" title="Remove habit">×</button></div>`).join('')||'<div class="empty">Add a habit to get started.</div>';$$('[data-habit]').forEach(el=>el.addEventListener('change',()=>{let a=data.habitLog[d]||[];data.habitLog[d]=el.checked?[...a,Number(el.dataset.habit)]:a.filter(x=>x!==Number(el.dataset.habit));save()}));$$('[data-remove-habit]').forEach(el=>el.addEventListener('click',()=>{let r=Number(el.dataset.removeHabit);if(!confirm('Remove "'+data.habits[r]+'"?'))return;data.habits.splice(r,1);Object.keys(data.habitLog).forEach(k=>{if(!k.endsWith('-tasks'))data.habitLog[k]=data.habitLog[k].filter(x=>x!==r).map(x=>x>r?x-1:x)});save()}));let days=weekDays(),total=0,possible=days.length*data.habits.length;$('#habitWeek').innerHTML=days.map(x=>{let n=(data.habitLog[x.date]||[]).length;total+=n;return `<div class="daybox ${n?'good':''}"><strong>${x.name}</strong><span>${n}/${data.habits.length}</span></div>`}).join('');let pct=possible?Math.round(total/possible*100):0;$('#habitWeekPct').textContent=pct+'%';$('#habitWeekBar').style.width=pct+'%'}
- function loadCheckin(){let d=today(),c=data.checkins[d]||{};$('#checkinDate').textContent=dateLabel(d);let f=$('#checkinForm');['priority','money','skill','pattern'].forEach(k=>f.elements[k].value=c[k]||'');let r=c.reflection||{};let rf=$('#reflectionForm');['accomplished','avoided','improve','intended','situation','instead','reason','nextTime'].forEach(k=>rf.elements[k].value=r[k]||'')}
+ function loadCheckin(){let d=today(),c=data.checkins[d]||{};$('#checkinDate').textContent=dateLabel(d);let f=$('#checkinForm');['priority','money','skill','pattern'].forEach(k=>f.elements[k].value=c[k]||'');let r=c.reflection||{};let rf=$('#reflectionForm');['accomplished','avoided','improve','intended','situation','instead','reason','nextTime'].forEach(k=>rf.elements[k].value=r[k]||'');$('#patternTracker').open=['intended','situation','instead','reason','nextTime'].some(k=>r[k])}
  function renderCheckins(){let entries=Object.entries(data.checkins).sort((a,b)=>b[0].localeCompare(a[0])).slice(0,5);$('#recentCheckins').innerHTML=entries.length?entries.map(([d,c])=>`<div class="goalrow"><div><strong>${dateLabel(d)}</strong><small>${esc(c.priority||'No priority recorded')}${c.reflection?.instead?` · Instead: ${esc(c.reflection.instead)}`:''}${c.reflection?.reason?` · Why: ${esc(c.reflection.reason)}`:''}</small></div><span class="pill">Saved</span></div>`).join(''):'Your saved reflections will appear here.'}
  function renderReviews(){let entries=Object.entries(data.reviews).sort((a,b)=>b[0].localeCompare(a[0])).slice(0,6);$('#pastReviews').innerHTML=entries.length?entries.map(([d,r])=>`<div class="goalrow"><div><strong>Week of ${dateLabel(d)}</strong><small>${esc(r.next||r.wins||'Review saved')}</small></div><span class="pill">Saved</span></div>`).join(''):'Your weekly reviews will appear here.'}
  $('#checkinForm').addEventListener('submit',e=>{e.preventDefault();let f=e.target;data.checkins[today()]={...data.checkins[today()],priority:f.priority.value,money:f.money.value,skill:f.skill.value,pattern:f.pattern.value};save();toast('Daily check-in saved')});$('#reflectionForm').addEventListener('submit',e=>{e.preventDefault();let f=e.target;data.checkins[today()]={...(data.checkins[today()]||{}),reflection:{accomplished:f.accomplished.value,avoided:f.avoided.value,improve:f.improve.value,intended:f.intended.value,situation:f.situation.value,instead:f.instead.value,reason:f.reason.value,nextTime:f.nextTime.value}};save();toast('Reflection saved')});
